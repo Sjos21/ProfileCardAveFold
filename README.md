@@ -86,5 +86,10 @@ Software Developer
 
 [GitHub](https://github.com/Sjos21)
 
+Image of the Profile card in light theme:
 <img width="671" height="909" alt="image" src="https://github.com/user-attachments/assets/922310a5-7a2a-4d70-8573-b946618eb5b8" />
+
+Image of the Profile card in dark theme:
+<img width="653" height="907" alt="image" src="https://github.com/user-attachments/assets/725825af-5a2d-40f8-af24-8cc9cfcd7e2a" />
+
 
