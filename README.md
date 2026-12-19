@@ -85,3 +85,6 @@ The following areas were checked:
 Software Developer
 
 [GitHub](https://github.com/Sjos21)
+
+<img width="671" height="909" alt="image" src="https://github.com/user-attachments/assets/922310a5-7a2a-4d70-8573-b946618eb5b8" />
+
